@@ -1,0 +1,6 @@
+torch>=2.2.0
+torchvision>=0.13.0
+timm>=0.4.12
+fvcore
+einops
+submitit
